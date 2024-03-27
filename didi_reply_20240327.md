@@ -121,7 +121,7 @@ public class TestMain {
         }
         System.out.println("-------用例分割线----------");
 
-        // 反向测试用例（一个列表为空）
+        // 反向测试用例（一个列表为空，个数不够三个）
         List<Integer> list1Reverse4 = Arrays.asList(1, 2);
         List<Integer> list2Reverse4 = new ArrayList<>();
         Result resultReverse4 = findMaxMinThree(list1Reverse4, list2Reverse4);
@@ -131,7 +131,7 @@ public class TestMain {
         }
         System.out.println("-------用例分割线----------");
 
-        // 反向测试用例（全为一个值）
+        // 反向测试用例（全为一个值，非重复个数不够三个）
         List<Integer> list1Reverse5 = Arrays.asList(1, 1, 1, 1, 1);
         List<Integer> list2Reverse5 = Arrays.asList(2, 2, 2);
         Result resultReverse5 = findMaxMinThree(list1Reverse5, list2Reverse5);
