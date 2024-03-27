@@ -12,10 +12,10 @@ import java.util.*;
 
 public class TestMain {
 
+    // 返回结果封装对象
     public static class Result {
         List<Integer> maxThree;
         List<Integer> minThree;
-
         public Result(List<Integer> max, List<Integer> min) {
             this.maxThree = max;
             this.minThree = min;
