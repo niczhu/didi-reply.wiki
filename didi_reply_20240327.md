@@ -91,7 +91,7 @@ public class TestMain {
         Result resultPositive = findMaxMinThree(list1Positive, list2Positive);
         System.out.println("最大三个数: " + resultPositive.maxThree);
         System.out.println("最小三个数: " + resultPositive.minThree);
-        System.out.println("-----------------");
+        System.out.println("-------用例分割线----------");
 
         // 反向测试用例（包含重复元素）
         List<Integer> list1Reverse1 = Arrays.asList(1, 2, 3, 3, 4, 5, 5);
